@@ -1,0 +1,18 @@
+{
+  "adrs": [
+    {
+      "id": "001",
+      "title": "Use vanilla JS over React",
+      "status": "Accepted",
+      "description": "We chose vanilla JS to avoid build tooling complexity and keep the project dependency-free. React would add significant overhead for an application of this scale.",
+      "createdAt": "2025-05-01"
+    },
+    {
+      "id": "002",
+      "title": "Use local JSON over a database",
+      "status": "Accepted",
+      "description": "A local JSON file is sufficient for this demo scope. A database would require a server, violating the no-build-step constraint in the constitution.",
+      "createdAt": "2025-05-01"
+    }
+  ]
+}
