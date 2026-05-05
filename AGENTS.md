@@ -8,9 +8,9 @@ Your only context is what is written in the files listed below.
 ## Mandatory reading before any action
 In this order:
 1. `.specify/memory/constitution.md` — governing principles, never violate these
-2. `.specify/specs/001-adr-tracker/spec.md` — what to build and why
-3. `.specify/specs/001-adr-tracker/plan.md` — how to build it
-4. `.specify/specs/001-adr-tracker/tasks.md` — what is done and what is next
+2. `specs/001-adr-tracker/spec.md` — what to build and why
+3. `.specs/001-adr-tracker/plan.md` — how to build it
+4. `.specs/001-adr-tracker/tasks.md` — what is done and what is next
 5. `.specify/extensions/ralph/progress.md` — what prior iterations did
 
 ## Behaviour rules
