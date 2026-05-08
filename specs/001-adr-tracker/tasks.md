@@ -124,6 +124,16 @@
 
 ---
 
+## Phase 8: Test Fixes
+
+**Purpose**: Fix any failing unit tests in tests/test.html so that all tests pass with 0 failures.
+
+- [ ] T033 Open tests/test.html logic, identify all failing tests, read the corresponding source files (js/adr.js, js/storage.js), and fix the failures — either by correcting the implementation to match the spec or by correcting incorrect test expectations; confirm all tests pass with 0 failures
+
+**Checkpoint**: Open tests/test.html in browser — all tests pass, 0 failures
+
+---
+
 ## Dependencies & Execution Order
 
 ### Phase Dependencies
@@ -200,6 +210,8 @@ T032 Quickstart end-to-end            ← after T029–T031
 3. + US2 → Can see all decisions at a glance → **Demo as readable registry**
 4. + US3 → Can read full decision context → **Demo as complete reference**
 5. + US4 → Can update decision lifecycle → **Demo as fully managed tracker**
+
+---
 
 ---
 
